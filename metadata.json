@@ -1,0 +1,6 @@
+{
+  "name": "MPI Pendidikan Pancasila Kelas 3 - Ulangan Akhir Semester",
+  "description": "Multimedia Pembelajaran Interaktif Pendidikan Pancasila Kelas 3 SD Negeri Pagebarang 01 untuk persiapan Ulangan Akhir Semester (Bab 1 Aku Anak Indonesia & Bab 2 Aku Patuh Aturan).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
